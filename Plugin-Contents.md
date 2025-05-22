@@ -57,7 +57,7 @@ Testing has also shown that negative values will reduce other carry weight bonus
 
 Menu options: `1X     2X     3X     4X     5X     6X     7X     8X     9X     10X`
 
-The second message box is where the player chooses which value to select inside the [GM_SACWL_AME_Menu](https://github.com/GumboCode/Mods-Skyrim-SACWL/blob/main/Source/Scripts/GM_SACWL_AME_Menu.psc) script array with 10 entries (array[0-9]). If the player chose the 1K option initially, the effect index number with a magnitude of 1K in the [GM_SACWL_ChgW_Spell](#gm_sacwl_chgw_spell) is 9, so the script array[0] (1X) would equal 9. To get a value of 2K, the array inside the script will assign the value of 10 to array[1] (2X).
+The second message box is where the player chooses which value to select inside the [GM_SACWL_AME_Menu](https://github.com/GumboCode/Mods-Skyrim-SACWL/blob/main/Source/Scripts/GM_SACWL_AME_Menu.psc) script array with 10 entries (array[0-9]). If the player chose the 1K option initially, the effect with a magnitude of 1K in the [GM_SACWL_ChgW_Spell](#gm_sacwl_chgw_spell) is 9, so the script array[0] (1X) would equal 9. To get a value of 2K, the array inside the script will assign the value of 10 to array[1] (2X).
 
 ## Magic Effects
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Magic_Effect)</sup>
