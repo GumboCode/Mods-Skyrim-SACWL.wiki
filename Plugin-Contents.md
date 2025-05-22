@@ -70,7 +70,7 @@ This magic effect modifies the player’s carry weight, and it shows the magnitu
 ### *GM_SACWL_ChgWM_MagicEf*
 <sup>Form IDs: (ESP = 0012C9) | (ESL = 003) Scripts: ([GM_SACWL_AME_Menu](https://github.com/GumboCode/Mods-Skyrim-SACWL/blob/main/Source/Scripts/GM_SACWL_AME_Menu.psc))</sup>
 
-This magic effect opens the carry weight menu when it's casted, and it shows in their inventory as a spell once they learn it. The [GM_SACWL_AME_Menu](https://github.com/GumboCode/Mods-Skyrim-SACWL/blob/main/Source/Scripts/GM_SACWL_AME_Menu.psc) script is what controls the spell and its magnitude based on the player’s selection. It modifies the [GM_SACWL_ChgW_Global](#gm_sacwl_chgw_global) with a number used by the [GM_SACWL_ChgW_Spell](#gm_sacwl_chgw_spell) effects to choose a magnitude, then adds the spell to the player.
+This magic effect opens the carry weight menu when it's casted, and it shows in the player's inventory as a spell once they learn it. The [GM_SACWL_AME_Menu](https://github.com/GumboCode/Mods-Skyrim-SACWL/blob/main/Source/Scripts/GM_SACWL_AME_Menu.psc) script is what controls the spell and its magnitude based on the player’s selection. It modifies the [GM_SACWL_ChgW_Global](#gm_sacwl_chgw_global) with a number used by the [GM_SACWL_ChgW_Spell](#gm_sacwl_chgw_spell) effects to choose a magnitude, then adds the spell to the player.
 
 ## Spells
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Spell)</sup>
